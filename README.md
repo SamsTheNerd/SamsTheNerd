@@ -2,6 +2,6 @@
 
 <center> 
 <a href="https://samsthenerd.com">
-<img src="https://github.com/SamsTheNerd/portfolio/blob/main/static/assets/88x31button_greenpink.png?raw=true" style="image-rendering: pixelated;"> 
+<img width="176" src="https://github.com/SamsTheNerd/SamsTheNerd/blob/main/webbuttonx4.png?raw=true"> 
 </a>
 </center>
